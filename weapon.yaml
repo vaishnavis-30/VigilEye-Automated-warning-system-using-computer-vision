@@ -1,0 +1,6 @@
+path: C:\\Users\\nithi\\OneDrive\\Desktop\\project\\guns-knives-yolo
+train: C:\\Users\\nithi\\OneDrive\\Desktop\\project\\guns-knives-yolo\\train\\images    
+val: C:\\Users\\nithi\\OneDrive\\Desktop\\project\\guns-knives-yolo\\valid\\images          
+
+nc: 2
+names: ["knife", "pistol"]
